@@ -266,8 +266,8 @@ importers:
         specifier: ^1.61.0
         version: 1.61.0(@types/react@19.3.0)(react@19.3.1)
       mongoose:
-        specifier: ^9.12.0
-        version: 9.12.0
+        specifier: ^9.12.2
+        version: 9.12.2
       motion:
         specifier: ^14.6.0
         version: 14.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -373,7 +373,7 @@ importers:
         version: 4.3.3
       ts-migrate-mongoose:
         specifier: ^5.3.3
-        version: 5.3.3(mongoose@9.12.0)
+        version: 5.3.3(mongoose@9.12.2)
       tw-animate-css:
         specifier: ^1.4.0
         version: 1.4.0
@@ -3199,8 +3199,8 @@ packages:
       socks:
         optional: true
 
-  mongoose@9.12.0:
-    resolution: {integrity: sha512-nM8yl6hPcXuT+LbJYV7aFk1PmBF+0xR159pHHlaDzrovT89yQ5k+ty38Vcnd5elLYixndveBFtHJaWS9b80cKg==}
+  mongoose@9.12.2:
+    resolution: {integrity: sha512-SoWBAJGaC7UJ8SCmsVd34kDmiq/lvyeENVTHTjR1ez+vyfY/cu/K5/uCgIoXA6pYV5yMAHM72sWVe6XuYYEqeA==}
     engines: {node: '>=20.19.0'}
 
   motion-dom@14.6.0:
@@ -6692,7 +6692,7 @@ snapshots:
       bson: 7.3.3
       mongodb-connection-string-url: 7.0.2
 
-  mongoose@9.12.0:
+  mongoose@9.12.2:
     dependencies:
       '@standard-schema/spec': 1.1.0
       kareem: 3.4.1
@@ -7403,9 +7403,9 @@ snapshots:
 
   trough@2.2.0: {}
 
-  ts-migrate-mongoose@5.3.3(mongoose@9.12.0):
+  ts-migrate-mongoose@5.3.3(mongoose@9.12.2):
     dependencies:
-      mongoose: 9.12.0
+      mongoose: 9.12.2
       tsx: 4.21.0
 
   tsconfig-paths@4.2.0:
